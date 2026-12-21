@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://oawais43-art.github.io/OWAIS-DEVELOPER-PORTFOLIO/sitemap.xml
