@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#155eef">
-<meta name="description" content="Owais Developer — web development, software solutions, AI tools and business websites.">
+<meta name="description" content="Owais Developer builds responsive business websites, e-commerce stores, custom web applications and AI-powered tools.">
+<meta property="og:title" content="Owais Developer | Websites, E-commerce & Web Apps">
+<meta property="og:description" content="Explore web development, e-commerce and AI projects by Owais Developer.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
 <title>Owais Developer | Web & Software Developer</title>
 <style>
 :root{--blue:#155eef;--blue2:#0b3b91;--ink:#10213b;--muted:#64748b;--line:#e5edf7;--bg:#f7faff;--white:#fff}
@@ -27,6 +31,19 @@ section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 
 .contact{background:linear-gradient(135deg,#103b87,#155eef);color:white}.contact .section-head p,.contact .kicker{color:#d6e5ff}.contact-card{max-width:760px;margin:auto;text-align:center;background:#ffffff12;border:1px solid #ffffff30;border-radius:22px;padding:32px}.contact-card p{color:#e3edff}.contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.contact .primary{background:white;color:#12469e;box-shadow:none}.contact .secondary{background:transparent;color:white;border-color:#ffffff70}
 footer{padding:23px 0;background:#0b1b35;color:#c8d5e8;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .whatsapp{position:fixed;right:19px;bottom:19px;z-index:30;background:#16a36a;color:white;border-radius:99px;padding:13px 17px;font-weight:800;box-shadow:0 10px 28px #087b4c45}
+
+.project-preview{height:172px;border-radius:14px;margin-bottom:18px;padding:15px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eaf2ff,#dce8fb)}
+.project-preview:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;background:#ffffff80;right:-48px;top:-75px}
+.mock-window{position:relative;z-index:1;width:82%;height:122px;border:5px solid #fff;border-bottom-width:9px;border-radius:10px;background:#fff;box-shadow:0 12px 28px #173d7220;padding:10px;transform:rotate(-2deg)}
+.mock-bar{height:7px;width:42%;border-radius:8px;background:#d8e5f7;margin-bottom:9px}.mock-line{height:6px;width:65%;border-radius:8px;background:#e7edf6;margin:6px 0}.mock-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:10px}.mock-grid i{display:block;height:42px;border-radius:6px;background:linear-gradient(145deg,#dce8fb,#f5f8ff)}
+.p-bloom{background:linear-gradient(135deg,#f8e8ef,#f5d7e5)}.p-bloom .mock-grid i{background:linear-gradient(145deg,#f3c7d9,#fff1f6)}
+.p-kids{background:linear-gradient(135deg,#e5f7f4,#d6edff)}.p-kids .mock-grid i{background:linear-gradient(145deg,#c5eddf,#fff0ca)}
+.p-ai{background:linear-gradient(135deg,#e9e5ff,#dce8ff)}.p-ai .mock-window{background:#111a35;border-color:#26345a}.p-ai .mock-bar{background:#8e9eff}.p-ai .mock-line{background:#465273}
+.p-rs{background:linear-gradient(135deg,#f4e8d7,#e8d2b6)}.p-rs .mock-grid i{background:linear-gradient(145deg,#caa77c,#f8ead8)}
+.project{overflow:hidden}.project .project-top{align-items:flex-start}.project a{display:inline-block;padding:8px 0}
+.process{background:#fff}.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.process-step{background:#f7faff;border:1px solid var(--line);border-radius:16px;padding:20px}.process-step b{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#e5efff;color:var(--blue);margin-bottom:12px}.process-step h3{font-size:1rem;margin:0 0 6px}.process-step p{font-size:.88rem;color:var(--muted);margin:0}
+@media(max-width:800px){.process-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.project-preview{height:150px}.process-grid{grid-template-columns:1fr}}
 @media(max-width:800px){.hero-grid{grid-template-columns:1fr;text-align:center;gap:38px}.lead{margin:auto}.actions{justify-content:center}.profile-wrap{width:min(300px,76vw)}.profile{height:370px}.float-tag{left:-12px}.skills{grid-template-columns:repeat(2,1fr)}.service-grid{grid-template-columns:1fr 1fr}nav{display:none;position:absolute;top:71px;left:0;right:0;background:white;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.nav.open nav{display:flex}.menu{display:block}}
 @media(max-width:540px){.hero{padding:55px 0}.about-grid,.projects,.service-grid{grid-template-columns:1fr}.skills{gap:10px}.skill{padding:15px}.skill h3{font-size:.92rem}section{padding:60px 0}.panel{padding:21px}.profile{height:350px}h1{letter-spacing:-1.7px}.whatsapp{right:12px;bottom:12px}}
 </style>
@@ -34,7 +51,7 @@ footer{padding:23px 0;background:#0b1b35;color:#c8d5e8;font-size:.88rem}.foot{di
 <body>
 <header><div class="wrap nav" id="nav"><a class="brand" href="#home">OWAIS <span>DEVELOPER</span></a><nav>
 <a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
-</nav><button class="menu" aria-label="Open menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button></div></header>
+</nav><button class="menu" aria-label="Open menu" aria-expanded="false" onclick="const n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button></div></header>
 <main>
 <section class="hero" id="home"><div class="wrap hero-grid"><div>
 <div class="eyebrow"><span class="dot"></span> Available for freelance projects</div>
@@ -61,15 +78,21 @@ footer{padding:23px 0;background:#0b1b35;color:#c8d5e8;font-size:.88rem}.foot{di
 <div class="service"><div class="symbol">◇</div><h3>Online Stores</h3><p>Product pages and e-commerce experiences for mobile users.</p></div>
 <div class="service"><div class="symbol">⚙</div><h3>Website Support</h3><p>Updates, improvements and basic SEO setup.</p></div>
 </div></div></section>
+<section class="process"><div class="wrap"><div class="section-head"><div class="kicker">A clear process</div><h2>How I Work</h2><p>From the first conversation to launch, every project has a simple plan.</p></div><div class="process-grid">
+<div class="process-step"><b>01</b><h3>Understand</h3><p>Discuss your goals, audience and required features.</p></div>
+<div class="process-step"><b>02</b><h3>Plan & Design</h3><p>Organize the pages, layout and user experience.</p></div>
+<div class="process-step"><b>03</b><h3>Build & Test</h3><p>Develop the website and check mobile and desktop layouts.</p></div>
+<div class="process-step"><b>04</b><h3>Launch</h3><p>Publish the project and help with handover and updates.</p></div>
+</div></div></section>
 <section id="projects"><div class="wrap"><div class="section-head"><div class="kicker">Selected work</div><h2>My Projects</h2><p>A few projects and development areas from my work.</p></div><div class="projects">
-<div class="project"><div class="project-top"><h3>Bloom by Aleesha</h3><span class="tag">Live Website</span></div><p>A branded online store project with a polished product presentation and customer-friendly shopping experience.</p><a href="https://oawais43-art.github.io/Bloom-by-Aleesha/" target="_blank" rel="noopener">Visit live website ↗</a></div>
-<div class="project"><div class="project-top"><h3>Bismillah Garments</h3><span class="tag">Live Website</span></div><p>An online garments store project with product management, an owner dashboard and order workflow features.</p><a href="https://bismillah456.github.io/BISMILLAH-Kids-Wear/" target="_blank" rel="noopener">Visit live website ↗</a></div>
-<div class="project"><div class="project-top"><h3>AI Tools Hub</h3><span class="tag">Live AI Platform</span></div><p>An AI tools platform bringing together AI chat, writing, translation and other productivity tools.</p><a href="https://oawais43-art.github.io/ai-tools-hub/" target="_blank" rel="noopener">Visit live website ↗</a></div>
-<div class="project"><div class="project-top"><h3>RS Fragrance</h3><span class="tag">Live Website</span></div><p>A product-focused fragrance website built to present products and the brand online.</p><a href="https://oawais43-art.github.io/RS-FRAGRANCE-/" target="_blank" rel="noopener">Visit live website ↗</a></div>
+<div class="project"><div class="project-preview p-bloom" aria-label="Decorative store website preview"><div class="mock-window"><div class="mock-bar"></div><div class="mock-line"></div><div class="mock-grid"><i></i><i></i><i></i></div></div></div><div class="project-top"><h3>Bloom by Aleesha</h3><span class="tag">Live Website</span></div><p>A branded online store project with a polished product presentation and customer-friendly shopping experience.</p><a href="https://oawais43-art.github.io/Bloom-by-Aleesha/" target="_blank" rel="noopener">Visit live website ↗</a></div>
+<div class="project"><div class="project-preview p-kids" aria-label="Decorative kids clothing store preview"><div class="mock-window"><div class="mock-bar"></div><div class="mock-line"></div><div class="mock-grid"><i></i><i></i><i></i></div></div></div><div class="project-top"><h3>Bismillah Garments</h3><span class="tag">Live Website</span></div><p>An online garments store project with product management, an owner dashboard and order workflow features.</p><a href="https://bismillah456.github.io/BISMILLAH-Kids-Wear/" target="_blank" rel="noopener">Visit live website ↗</a></div>
+<div class="project"><div class="project-preview p-ai" aria-label="Decorative AI dashboard preview"><div class="mock-window"><div class="mock-bar"></div><div class="mock-line"></div><div class="mock-grid"><i></i><i></i><i></i></div></div></div><div class="project-top"><h3>AI Tools Hub</h3><span class="tag">Live AI Platform</span></div><p>An AI tools platform bringing together AI chat, writing, translation and other productivity tools.</p><a href="https://oawais43-art.github.io/ai-tools-hub/" target="_blank" rel="noopener">Visit live website ↗</a></div>
+<div class="project"><div class="project-preview p-rs" aria-label="Decorative fragrance store preview"><div class="mock-window"><div class="mock-bar"></div><div class="mock-line"></div><div class="mock-grid"><i></i><i></i><i></i></div></div></div><div class="project-top"><h3>RS Fragrance</h3><span class="tag">Live Website</span></div><p>A product-focused fragrance website built to present products and the brand online.</p><a href="https://oawais43-art.github.io/RS-FRAGRANCE-/" target="_blank" rel="noopener">Visit live website ↗</a></div>
 </div></div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Have an idea?</div><h2>Let's Work Together</h2><p>Tell me what you want to build. Let's turn your idea into reality.</p></div><div class="contact-card"><h3>Owais Developer</h3><p>Available for website, software, AI tools and digital projects.</p><div class="contact-actions"><a class="btn primary" href="https://wa.me/923423689188?text=Assalamualaikum%20Owais%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WhatsApp Me</a><a class="btn secondary" href="tel:+923423689188">Call: 0342 3689188</a></div></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© <span id="year"></span> OWAIS DEVELOPER. All rights reserved.</span><span>Designed with purpose. Built for the web.</span></div></footer>
 <a class="whatsapp" href="https://wa.me/923423689188?text=Assalamualaikum%20Owais%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp ↗</a>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));</script>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('nav').classList.remove('open');document.querySelector('.menu').setAttribute('aria-expanded','false')}));</script>
 </body></html>
